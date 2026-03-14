@@ -1,4 +1,4 @@
-Listen
-Gruppen
-Vergleichen
-Browsererweiterung um Prospekt-Listen an hol zu schicken
+* Listen
+* Gruppen
+* Vergleichen
+* Browsererweiterung um Prospekt-Listen an hol zu schicken
